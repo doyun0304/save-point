@@ -377,8 +377,10 @@
         body { font-size: 16px; }
         .wrap { padding: 0 22px; }
         header.top { padding-top: 22px; gap: 4px 16px; }
-        nav.menu { font-size: 15px; margin-left: -10px; }
-        nav.menu a { padding: 6px 8px; }
+        nav.menu { font-size: 14px; margin-left: -5px; flex-wrap: nowrap; gap: 0; }
+        nav.menu a { padding: 6px 5px; gap: 5px; white-space: nowrap; }
+        nav.menu a::before { display: none; }
+        nav.menu a[aria-current="page"]::before { display: block; width: 6px; height: 6px; }
         .cover-bottom { padding-bottom: 48px; }
         main.col { padding-top: 48px; }
         .rows li, .notes li, .contact-list li { gap: 18px; }
